@@ -32,4 +32,4 @@ Year-to-date percentage change was calculated for each listed stock. Flat stocks
 - Tableau Public
 ## Source
 
-Ghana Stock Exchan
+Ghana Stock Exchange
